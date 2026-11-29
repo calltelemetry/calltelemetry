@@ -73,7 +73,7 @@ When operating on an installed host or appliance, always prefer the `ct` CLI ove
 | `ct update stable` | Pull and apply the latest stable release bundle |
 | `ct logs [service]` | View logs (e.g. `ct logs web`, `ct logs db`, `ct logs caddy`) |
 | `ct backup` | Create a full appliance database backup |
-| `ct reclaim-disk` | Safely identify and prune historical call records if disk is full |
+| `ct db reclaim` | Reclaim database disk space (partition drop / VACUUM FULL; stops web during the sweep) |
 | `ct build-appliance` | Run host preparation script (`prep.sh`) |
 
 ---
